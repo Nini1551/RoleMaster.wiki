@@ -22,10 +22,10 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 ## EPIC01 - Système de création et gestion de compte
 
 L’utilisateur doit pouvoir s’inscrire, se connecter et se déconnecter de la plateforme. Il doit pouvoir modifier ses données personnelles. Pour ce faire, il faut qu’il ait accès à une barre de navigation rendant accessible ces différentes options.
-* US01-01 : Accès à une barre de navigation
-* US01-02 : Inscription sur la plateforme
-* US01-03 : Connexion et déconnexion de la plateforme
-* US01-04 : Accès à une page de gestion de profil
+* [US01-01 : Accès à une barre de navigation](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-01--acc%C3%A8s-%C3%A0-une-barre-de-navigation)
+* [US01-02 : Inscription sur la plateforme](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-02--inscription-sur-la-plateforme)
+* [US01-03 : Connexion et déconnexion de la plateforme](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-03--connexion-et-d%C3%A9connexion-de-la-plateforme)
+* [US01-04 : Accès à une page de gestion de profil](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-04--acc%C3%A8s-%C3%A0-une-page-de-gestion-de-profil)
 
 # 3. User Stories
 
@@ -44,6 +44,8 @@ Pour rappel, une US analysée comporte :
 Fournir également avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+
+Les tâches techniques sont disponible via [le GitHub Project](https://github.com/users/Nini1551/projects/5/views/1).
 
 ## US01-01 : Accès à une barre de navigation
 
