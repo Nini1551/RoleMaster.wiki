@@ -9,13 +9,11 @@
 
 # 1. Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
+* Utilisateur : Toute personne qui veut accéder à la plateforme. Pour devenir utilisateur, il doit se créer un compte sur la plateforme.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Maître du jeu : Un utilisateur qui crée une campagne est considéré comme le maître du jeu de cette campagne.
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Joueur : Un utilisateur qui crée un personnage est considéré comme le joueur de ce personnage.
 
 # 2. EPICs
 
