@@ -15,7 +15,7 @@ Les clients, BOSWELL Franklin; DENEUBOURG Néo; LEEMANS Gaëtane et TALIBI Zacha
 ## Technologies choisies
 
 * Backend : ExpressJS (framework de NodeJS)
-* Frontend : Ionic (framework de Angular)
+* Frontend : Angular
 * Database : PostgreSQL
 * ...
 
