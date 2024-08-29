@@ -18,3 +18,4 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+* [Vidéo US perso Vervaeren Lucien](https://ephec-my.sharepoint.com/:v:/g/personal/he202256_students_ephec_be/EVJDuN_B3OlJv6JsD5mM77wBcjMRcLxihZyYMgzptj6hdw?e=a4BKBa&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
