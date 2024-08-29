@@ -19,3 +19,4 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 * [Vidéo US perso Vervaeren Lucien](https://ephec-my.sharepoint.com/:v:/g/personal/he202256_students_ephec_be/EVJDuN_B3OlJv6JsD5mM77wBcjMRcLxihZyYMgzptj6hdw?e=a4BKBa&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+* [Vidéo US perso Huybrechts Louis](https://ephec-my.sharepoint.com/:v:/g/personal/he202219_students_ephec_be/EfLBrWWZZWBMtlEmGOHClpQBy0hsFvniy8pKH5-0-5drxA?e=h86lqH&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
