@@ -25,7 +25,13 @@ L’utilisateur doit pouvoir s’inscrire, se connecter et se déconnecter de la
 * [US01-01 : Accès à une barre de navigation](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-01--acc%C3%A8s-%C3%A0-une-barre-de-navigation)
 * [US01-02 : Inscription sur la plateforme](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-02--inscription-sur-la-plateforme)
 * [US01-03 : Connexion et déconnexion de la plateforme](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-03--connexion-et-d%C3%A9connexion-de-la-plateforme)
-* [US01-04 : Accès à une page de gestion de profil](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-04--acc%C3%A8s-%C3%A0-une-page-de-gestion-de-profil)
+* [US01-04 : Accès à une page de gestion de profil](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-04--acc%C3%A8s-%C3%A0-une-page-de-gestion-de-profil)  
+
+## EPIC01 - Système de création de personnages
+
+L'utilisateur doit pouvoir créer et supprimer des personnages. Pour chacun de ces personnages, il doit pouvoir créer des notes, nommer ces notes et les supprimer.
+* [US02-01 : Création de personnage](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog/_edit#us02-01--cr%C3%A9ation-de-personnage)
+* [US02-02 : Création de note de personnage](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog#us01-01--acc%C3%A8s-%C3%A0-une-barre-de-navigation)
 
 # 3. User Stories
 
@@ -112,3 +118,30 @@ En tant qu’utilisateur, je souhaite avoir accès à une page de gestion de pro
 
 ### Prérequis
 * [US01-03 : Connexion et déconnexion de la plateforme](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog/_edit#us01-03--connexion-et-d%C3%A9connexion-de-la-plateforme)
+
+## US02-01 : Création de personnage
+
+### Description
+En tant qu’utilisateur, je souhaite pouvoir créer des personnages. Les personnages seront créés via un nom. Une fois créés, les personnages s'afficheront en dessous du formulaire de création et pourront être supprimé via un bouton. Cliquer sur le nom d'un personnage amène vers une page propre à ce personnage.
+
+### Critère d’acceptance
+* Via un formulaire dédié, l'utilisateur doit pouvoir créé un personnage via un nom. Celui-ci est obligatoire et ne peut contenir d'espaces. Deux personnages d'un même utilisateur ne peuvent pas avoir le même nom.
+* Une fois créé, le personnage doit s'afficher en dessous du formulaire de création, l'un dessous de l'autre. Chaque personnage affichera son nom et un bouton pour le supprimer.
+* Supprimer un personnage le fait disparaitre de la liste.
+* Cliquer sur le nom d'un personnage doit amener à une page propre à ce personnage qui affiche au minimum le nom de celui-ci.
+
+### Prérequis
+/
+
+## US02-02 : Création de note de personnage
+
+### Description
+En tant qu’utilisateur, je souhaite pouvoir créer des notes de personnages. Les personnages seront créés via un nom et une description de note. Une fois créés, les notes s'afficheront en dessous du formulaire de création et pourront être supprimé via un bouton.
+
+### Critère d’acceptance
+* Via un formulaire dédié, l'utilisateur doit pouvoir créé une note via un nom et une description de note. Le nom est obligatoire et ne peut contenir d'espaces. Deux notes d'un même personnage ne peuvent avoir le même nom
+* Une fois créé, la note doit s'afficher en dessous du formulaire de création, l'un dessous de l'autre. Chaque note affichera son nom et un bouton pour le supprimer.
+* Supprimer une note la fait disparaitre de la liste.
+
+### Prérequis
+* [US02-01 : Création de personnage](https://github.com/Nini1551/RoleMaster/wiki/Epic-Us-Backlog/_edit#us02-01--cr%C3%A9ation-de-personnage)
